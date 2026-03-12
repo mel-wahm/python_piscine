@@ -1,0 +1,8 @@
+# Data manipulation and analysis library
+pandas==1.5.3
+# HTTP library for API calls
+requests>=2.31.0
+# Plotting and visualization library
+matplotlib>=3.7.5
+# Numerical computing library (below v2)
+numpy<2
